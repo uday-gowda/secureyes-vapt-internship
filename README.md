@@ -10,12 +10,12 @@ Portfolio documentation, 12-week learning curriculum, and final Vulnerability As
 secureyes-vapt-internship/
 ├── README.md
 ├── report/
-│   ├── Hostel_MS_v3_VAPT_Final_Report.pdf            
-│   └── Hostel_MS_v3_VAPT_Final_Report.docx           
+│   ├── Hostel MS v3 VAPT Final Report.pdf            
+│   └── Hostel MS v3 VAPT Final Report.docx           
 ├── presentation/
-│   └── Application_VAPT_Internship_Presentation.pptx 
+│   └── Application VAPT Internship Presentation.pptx 
 └── docs/
-    └── internship-completion-letter.pdf              
+    └── internship completion letter.pdf              
 ```
 
 ## Internship Overview
